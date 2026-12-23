@@ -26,6 +26,13 @@ def generate_launch_description():
         ),
     )
     
+    maze_solver = Node(
+        package="mechabot_scripts",
+        executable="maze_solver",
+        name="maze_solver",
+        output="screen"
+    )
+    
     # joystick = IncludeLaunchDescription(
     #     os.path.join(
     #         get_package_share_directory("mechabot_controller"),
@@ -40,5 +47,5 @@ def generate_launch_description():
     return LaunchDescription([
         gazebo,
         controller,
-        #joystick,
+        maze_solver
     ])
