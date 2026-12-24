@@ -22,7 +22,7 @@ def generate_launch_description():
         description="Absolute path to robot urdf file"
     )
 
-    world_name_arg = DeclareLaunchArgument(name="world_name", default_value="qr_maze")
+    world_name_arg = DeclareLaunchArgument(name="world_name", default_value="small_house")
 
     world_path = PathJoinSubstitution([
             mechabot_description,
@@ -75,7 +75,7 @@ def generate_launch_description():
             "-z", "0.0",  
             "-R", "0.0", 
             "-P", "0.0",
-            "-Y", "-1.57", 
+            "-Y", "0.0" 
         ],
     )
 
