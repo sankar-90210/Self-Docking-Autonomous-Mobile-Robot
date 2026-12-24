@@ -11,6 +11,9 @@
   <depend>mechabot_description</depend>
   <depend>mechabot_controller</depend>  
   <depend>mechabot_scripts</depend>
+  <depend>mechabot_mapping</depend>
+  <depend>mechabot_localization</depend>
+  
   <test_depend>ament_lint_auto</test_depend>
   <test_depend>ament_lint_common</test_depend>
 
