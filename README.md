@@ -18,3 +18,4 @@ sudo apt install ros-jazzy-robot-localization ros-jazzy-nav2-amcl ros-jazzy-tf-t
 /// Install ROS2 Jazzy nav2 rviz plugins dependency
 sudo apt install ros-jazzy-nav2-rviz-plugins
 
+/// Use and install GROOT2 Behavior Tree for custom BT XML creation
