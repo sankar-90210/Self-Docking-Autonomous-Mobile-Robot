@@ -1,5 +1,6 @@
 behavior_server:
   ros__parameters:
+    enable_stamped_cmd_vel: true
     costmap_topic: local_costmap/costmap_raw
     footprint_topic: local_costmap/published_footprint
     cycle_frequency: 10.0
