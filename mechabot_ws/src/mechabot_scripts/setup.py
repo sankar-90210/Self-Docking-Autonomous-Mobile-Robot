@@ -29,7 +29,9 @@ setup(
             'read_camera = mechabot_scripts.read_camera:main',
             'detect_marker = mechabot_scripts.detect_marker:main',
             'maze_solver = mechabot_scripts.maze_solver:main',
-            'auto_dock_undock = mechabot_scripts.auto_dock_undock:main',            
+            'auto_dock_undock = mechabot_scripts.auto_dock_undock:main',  
+            'docking_with_patrolling = mechabot_scripts.docking_with_patrolling:main',  
+            'docking_with_battery = mechabot_scripts.docking_with_battery:main'        
         ],
     },
 )
