@@ -1,0 +1,13 @@
+<?xml version="1.0" ?>
+<robot name="amrbot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+    <!-- Load Simulated or Real Hardware Interfaces -->
+    <!-- <xacro:arg name="is_sim" default="true"/> -->
+
+    <xacro:include filename="$(find amrbot_description)/urdf/amrbot_base.xacro" />
+    <xacro:include filename="$(find amrbot_description)/urdf/amrbot_sensors.xacro"/>
+ 
+    <xacro:include filename="$(find amrbot_description)/urdf/amrbot_gazebo.xacro"/>
+    <xacro:include filename="$(find amrbot_description)/urdf/amrbot_ros2control.xacro"/> 
+    
+</robot>
