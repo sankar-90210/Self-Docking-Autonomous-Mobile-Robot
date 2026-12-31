@@ -23,3 +23,4 @@ sudo apt install ros-jazzy-nav2-rviz-plugins
 ///Install Twist Mux
 
 /// Demo Vid SIm, Deployment Dockerisation
+/// TODO: Hardware interfacing, electronics, 3D printing, assembly.
